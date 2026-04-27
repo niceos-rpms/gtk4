@@ -1,0 +1,63 @@
+{
+  "actions": [],
+  "diff": {
+    "package": "gtk4",
+    "package_fields": {
+      "epoch": {
+        "changed": false,
+        "new": null,
+        "old": null
+      },
+      "evr": {
+        "changed": false,
+        "new": "4.18.6-1",
+        "old": "4.18.6-1"
+      },
+      "name": {
+        "changed": false,
+        "new": "gtk4",
+        "old": "gtk4"
+      },
+      "release": {
+        "changed": false,
+        "new": "1",
+        "old": "1"
+      },
+      "version": {
+        "changed": false,
+        "new": "4.18.6",
+        "old": "4.18.6"
+      }
+    },
+    "sources": {
+      "added": [],
+      "changed_same_name": [],
+      "kind_or_index_changed": [],
+      "new_total": 1,
+      "old_total": 1,
+      "removed": [],
+      "unchanged": [
+        "gtk-4.18.6.tar.xz"
+      ]
+    },
+    "spec": {
+      "changed_vs_dst": false,
+      "changed_vs_lock": false,
+      "dst_sha256": "a9490cd58398f35f4b3470f0db183e1cf73a80d1fa5f9410aa38eeaaed0ed09c",
+      "exists_in_core": true,
+      "new_sha256": "a9490cd58398f35f4b3470f0db183e1cf73a80d1fa5f9410aa38eeaaed0ed09c",
+      "old_lock_sha256": "a9490cd58398f35f4b3470f0db183e1cf73a80d1fa5f9410aa38eeaaed0ed09c"
+    },
+    "spec_file": "gtk4.spec",
+    "status": "existing"
+  },
+  "dry_run": false,
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "mode": "update",
+  "package": "gtk4",
+  "run_id": "20260427T175349Z"
+}

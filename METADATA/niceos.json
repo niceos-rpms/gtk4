@@ -1,0 +1,156 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:gtk4:gtk4:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {
+    "BuildRequires": [
+      "appstream-util",
+      "rst2man",
+      "cups-devel",
+      "desktop-file-utils",
+      "docbook-style-xsl",
+      "gcc",
+      "gcc-c++",
+      "gettext",
+      "gi-docgen",
+      "glslc",
+      "meson",
+      "pkgconfig(avahi-gobject)",
+      "pkgconfig(cairo) >= 1.18.0",
+      "pkgconfig(cairo-gobject) >= 1.18.0",
+      "pkgconfig(colord)",
+      "pkgconfig(egl)",
+      "pkgconfig(epoxy)",
+      "pkgconfig(gdk-pixbuf-2.0) >= 2.30.0",
+      "pkgconfig(glib-2.0) >= 2.84.0",
+      "pkgconfig(gobject-introspection-1.0)",
+      "pkgconfig(graphene-gobject-1.0)",
+      "pkgconfig(gstreamer-player-1.0) >= 1.24.0",
+      "pkgconfig(harfbuzz) >= 8.4",
+      "pkgconfig(json-glib-1.0)",
+      "pkgconfig(libjpeg)",
+      "pkgconfig(libpng)",
+      "pkgconfig(librsvg-2.0)",
+      "pkgconfig(libtiff-4)",
+      "pkgconfig(pango) >= 1.56.0",
+      "pkgconfig(tracker-sparql-3.0)",
+      "pkgconfig(vulkan)",
+      "pkgconfig(wayland-client) >= 1.21.0",
+      "pkgconfig(wayland-cursor) >= 1.21.0",
+      "pkgconfig(wayland-egl) >= 1.21.0",
+      "pkgconfig(wayland-protocols) >= 1.31",
+      "pkgconfig(xcomposite)",
+      "pkgconfig(xcursor)",
+      "pkgconfig(xdamage)",
+      "pkgconfig(xfixes)",
+      "pkgconfig(xi)",
+      "pkgconfig(xinerama)",
+      "pkgconfig(xkbcommon)",
+      "pkgconfig(xrandr)",
+      "pkgconfig(xrender)",
+      "python3-gobject-introspection"
+    ],
+    "Requires": [
+      "adwaita-icon-theme",
+      "cairo(x86-64) >= 1.18.0",
+      "cairo-gobject(x86-64) >= 1.18.0",
+      "glib2(x86-64) >= 2.84.0",
+      "gstreamer1-plugins-bad-free-libs(x86-64) >= 1.24.0",
+      "gtk-update-icon-cache",
+      "gtk4 = 4.18.6-1",
+      "gtk4(x86-64) = 4.18.6-1",
+      "harfbuzz(x86-64) >= 8.4",
+      "hicolor-icon-theme",
+      "libepoxy(x86-64) >= 1.4",
+      "libwayland-client(x86-64) >= 1.21.0",
+      "libwayland-cursor(x86-64) >= 1.21.0",
+      "pango(x86-64) >= 1.56.0",
+      "shared-mime-info"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_rpm": "pkg:rpm/gtk4@4.18.6-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": false,
+      "name": null,
+      "version": null
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "4a9267ce984965d6baec80008d755fbde2d97fe8918a35aa5709100b81b65e84",
+  "metadata_format": 2,
+  "package_dir": "gtk4",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/gtk4.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "gtk-4.18.6.tar.xz",
+        "gost12": "f9ecb612bba7b89fc44b6fcb0543f6cc73db63c99b198ae55b1d75e045197773",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "gtk-4.18.6.tar.xz",
+        "remote_url": "https://download.gnome.org/sources/gtk/4.18/gtk-4.18.6.tar.xz",
+        "sha256": "e1817c650ddc3261f9a8345b3b22a26a5d80af154630dedc03cc7becefffd0fa",
+        "size": 17710412,
+        "token": "https://download.gnome.org/sources/gtk/4.18/gtk-4.18.6.tar.xz",
+        "wanted": "gtk-4.18.6.tar.xz"
+      }
+    ],
+    "patches_total": 0,
+    "sources_total": 1,
+    "total": 1
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "4.18.6-1",
+    "gost12": "302282e6e4d1e28d8bb53ca10858d3598dae8ac8f2b6ff4ffadad167e438ea07",
+    "license": "LGPL-2.0-or-later AND LGPL-2.1-or-later AND Apache-2.0 AND CC0-1.0 AND MIT AND MIT-open-group AND HPND-sell-variant AND GPL-2.0-or-later AND GPL-3.0-or-later AND OFL-1.1",
+    "name_tag": "gtk4",
+    "preprocessed_sha256": "40f9501386f61f6f5ce7a93c98da7dcbbd482a771db74bdb732636d8be956aff",
+    "release": "1",
+    "sha256": "a9490cd58398f35f4b3470f0db183e1cf73a80d1fa5f9410aa38eeaaed0ed09c",
+    "summary": "GTK graphical user interface library / Графическая библиотека интерфейса GTK",
+    "url": "https://www.gtk.org",
+    "version": "4.18.6"
+  },
+  "upstream_hints": {
+    "github": [],
+    "gitlab": [],
+    "hosts": [
+      "download.gnome.org",
+      "www.gtk.org"
+    ]
+  }
+}

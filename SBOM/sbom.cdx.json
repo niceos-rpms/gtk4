@@ -1,0 +1,118 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://www.gtk.org"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "LGPL-2.0-or-later AND LGPL-2.1-or-later AND Apache-2.0 AND CC0-1.0 AND MIT AND MIT-open-group AND HPND-sell-variant AND GPL-2.0-or-later AND GPL-3.0-or-later AND OFL-1.1"
+          }
+        }
+      ],
+      "name": "gtk4",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "gtk4"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "4.18.6-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "a9490cd58398f35f4b3470f0db183e1cf73a80d1fa5f9410aa38eeaaed0ed09c"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "4a9267ce984965d6baec80008d755fbde2d97fe8918a35aa5709100b81b65e84"
+        }
+      ],
+      "purl": "pkg:rpm/gtk4@4.18.6-1",
+      "type": "library",
+      "version": "4.18.6-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "e1817c650ddc3261f9a8345b3b22a26a5d80af154630dedc03cc7becefffd0fa"
+        }
+      ],
+      "name": "gtk-4.18.6.tar.xz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://download.gnome.org/sources/gtk/4.18/gtk-4.18.6.tar.xz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "gtk-4.18.6.tar.xz"
+        }
+      ],
+      "type": "file"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://www.gtk.org"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "LGPL-2.0-or-later AND LGPL-2.1-or-later AND Apache-2.0 AND CC0-1.0 AND MIT AND MIT-open-group AND HPND-sell-variant AND GPL-2.0-or-later AND GPL-3.0-or-later AND OFL-1.1"
+          }
+        }
+      ],
+      "name": "gtk4",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "gtk4"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "4.18.6-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "a9490cd58398f35f4b3470f0db183e1cf73a80d1fa5f9410aa38eeaaed0ed09c"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "4a9267ce984965d6baec80008d755fbde2d97fe8918a35aa5709100b81b65e84"
+        }
+      ],
+      "purl": "pkg:rpm/gtk4@4.18.6-1",
+      "type": "library",
+      "version": "4.18.6-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}
